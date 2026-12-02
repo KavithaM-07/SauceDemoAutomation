@@ -100,4 +100,4 @@ screenshots – Failure screenshots
 
 Author
 
- Kavitha.M -QA Automation Testing Project
+ Kavitha M. -QA Automation Testing Project
