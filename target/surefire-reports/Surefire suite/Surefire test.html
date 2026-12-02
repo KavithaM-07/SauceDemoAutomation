@@ -1,0 +1,265 @@
+<html>
+<head>
+<title>TestNG:  Surefire test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Surefire test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>37/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Wed Dec 02 16:52:56 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>202 seconds (202845 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='tests.InternetDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.InternetDataDrivenLoginTest<br>Parameters: TD06, The Internet, Valid login, tomsmith, SuperSecretPassword!, Login successful</td>
+<td></td>
+<td>6</td>
+<td>tests.InternetDataDrivenLoginTest@2133814f</td></tr>
+<tr>
+<td title='tests.InternetTest.dropdownTest()'><b>dropdownTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetTest.deleteElementTest()'><b>deleteElementTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>5</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.InternetDataDrivenLoginTest<br>Parameters: TD08, The Internet, Invalid password, tomsmith, wrong_password, Error message displayed</td>
+<td></td>
+<td>5</td>
+<td>tests.InternetDataDrivenLoginTest@2133814f</td></tr>
+<tr>
+<td title='tests.InternetTest.javaScriptConfirmTest()'><b>javaScriptConfirmTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyProductDescriptionsTest()'><b>verifyProductDescriptionsTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.SauceDemoDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.SauceDemoDataDrivenLoginTest<br>Parameters: TD02, SauceDemo, Invalid username, invalid_user, secret_sauce, Error message displayed</td>
+<td></td>
+<td>1</td>
+<td>tests.SauceDemoDataDrivenLoginTest@23f7d05d</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyProductDetailsTest()'><b>verifyProductDetailsTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.sortPriceLowToHigh()'><b>sortPriceLowToHigh</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.validLoginTest()'><b>validLoginTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.SauceDemoDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.SauceDemoDataDrivenLoginTest<br>Parameters: TD04, SauceDemo, Empty username, , secret_sauce, Username required message</td>
+<td></td>
+<td>0</td>
+<td>tests.SauceDemoDataDrivenLoginTest@23f7d05d</td></tr>
+<tr>
+<td title='tests.InternetDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.InternetDataDrivenLoginTest<br>Parameters: TD10, The Internet, Empty password, tomsmith, , Error message displayed</td>
+<td></td>
+<td>5</td>
+<td>tests.InternetDataDrivenLoginTest@2133814f</td></tr>
+<tr>
+<td title='tests.LoginTest.addToCartTest()'><b>addToCartTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.InternetTest.addElementTest()'><b>addElementTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>3</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.InternetDataDrivenLoginTest<br>Parameters: TD09, The Internet, Empty username, , SuperSecretPassword!, Error message displayed</td>
+<td></td>
+<td>6</td>
+<td>tests.InternetDataDrivenLoginTest@2133814f</td></tr>
+<tr>
+<td title='tests.LoginTest.sortNameZToATest()'><b>sortNameZToATest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.invalidPasswordTest()'><b>invalidPasswordTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyCartContentTest()'><b>verifyCartContentTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.InternetDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.InternetDataDrivenLoginTest<br>Parameters: TD07, The Internet, Invalid username, invalid_user, SuperSecretPassword!, Error message displayed</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetDataDrivenLoginTest@2133814f</td></tr>
+<tr>
+<td title='tests.LoginTest.sortNameAToZTest()'><b>sortNameAToZTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyProductCountTest()'><b>verifyProductCountTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.LoginTest.sortPriceHighToLowTest()'><b>sortPriceHighToLowTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.InternetTest.validLoginTest()'><b>validLoginTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>5</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetTest.javaScriptPromptTest()'><b>javaScriptPromptTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>3</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetTest.logoutTest()'><b>logoutTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetTest.invalidUsernameTest()'><b>invalidUsernameTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>3</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyProductPricesTest()'><b>verifyProductPricesTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.SauceDemoDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.SauceDemoDataDrivenLoginTest<br>Parameters: TD05, SauceDemo, Empty password, standard_user, , Password required message</td>
+<td></td>
+<td>1</td>
+<td>tests.SauceDemoDataDrivenLoginTest@23f7d05d</td></tr>
+<tr>
+<td title='tests.InternetTest.checkboxTest()'><b>checkboxTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.InternetTest.javaScriptAlertTest()'><b>javaScriptAlertTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>4</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.LoginTest.logOutTest()'><b>logOutTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>2</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.InternetTest.dynamicLoadingTest()'><b>dynamicLoadingTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>14</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.LoginTest.verifyProductNamesTest()'><b>verifyProductNamesTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.InternetTest.invalidPasswordTest()'><b>invalidPasswordTest</b><br>Test class: tests.InternetTest</td>
+<td></td>
+<td>5</td>
+<td>tests.InternetTest@4c15e7fd</td></tr>
+<tr>
+<td title='tests.LoginTest.removeFromCartTest()'><b>removeFromCartTest</b><br>Test class: tests.LoginTest</td>
+<td></td>
+<td>1</td>
+<td>tests.LoginTest@23986957</td></tr>
+<tr>
+<td title='tests.SauceDemoDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.SauceDemoDataDrivenLoginTest<br>Parameters: TD01, SauceDemo, Valid login, standard_user, secret_sauce, Login successful</td>
+<td></td>
+<td>1</td>
+<td>tests.SauceDemoDataDrivenLoginTest@23f7d05d</td></tr>
+<tr>
+<td title='tests.SauceDemoDataDrivenLoginTest.loginWithExcelData()'><b>loginWithExcelData</b><br>Test class: tests.SauceDemoDataDrivenLoginTest<br>Parameters: TD03, SauceDemo, Invalid password, standard_user, wrong_password, Error message displayed</td>
+<td></td>
+<td>1</td>
+<td>tests.SauceDemoDataDrivenLoginTest@23f7d05d</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,11 @@
+pages\SauceDemoLoginPage.class
+org\example\Main.class
+pages\InternetDynamicLoadingPage.class
+pages\SauceDemoProductsPage.class
+pages\InternetAddRemovePage.class
+pages\InternetCheckboxPage.class
+pages\InternetLoginPage.class
+pages\SauceDemoMenuPage.class
+pages\SauceDemoCartPage.class
+pages\InternetDropdownPage.class
+pages\InternetAlertsPage.class
